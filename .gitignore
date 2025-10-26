@@ -1,0 +1,15 @@
+/.venv
+/EGG-INFO
+/distribute-*.tar.gz
+/man
+/tilecloud.egg-info
+/.mypy_cache/
+/dist/
+.coverage
+*.egg
+*.jpg
+*.log
+*.mbtiles
+*.png
+*.pyc
+/.github/changelog-generator-cache
